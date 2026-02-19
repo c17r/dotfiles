@@ -19,7 +19,13 @@ export LIBRARY_PATH="$HOMEBREW_LIBRARY_PATH:$(path_remove $HOMEBREW_LIBRARY_PATH
 function brew() {
 	/usr/bin/env PATH="$(path_remove $(pyenv root)/shims)" /opt/homebrew/bin/brew "$@"
 }
+export -f brew
 
 function brew-update() {
-	brew update && brew upgrade && brew pyenv-sync && brew rbenv-sync && brew nodenv-sync
+	brew update \
+		&& brew upgrade --greedy \
+		&& brew pyenv-sync \
+		&& brew rbenv-sync \
+		&& brew nodenv-sync
 }
+export -f brew-update

@@ -21,7 +21,7 @@ if $stdin.gets.strip.downcase[0] != 'y'
   exit
 end
 
-pwned = open(url) do |response|
+pwned = URI.open(url) do |response|
   Hash[response.each_line.map { |line|
     suffix, count = line.strip.split(':')
     [(prefix + suffix).upcase, count.to_i]

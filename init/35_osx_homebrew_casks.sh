@@ -6,10 +6,9 @@ is_osx || return 1
 
 # Ensure the cask keg and recipe are installed.
 kegs=(
-  homebrew/cask-drivers
-  homebrew/cask-fonts
-  homebrew/cask-versions
   sdkman/tap
+  oven-sh/bun
+  twitchdev/twitch
 )
 brew_tap_kegs
 
@@ -45,6 +44,7 @@ casks_common=(
   vlc
   zoom
   ghostty
+  orbstack
 
   # Quick Look plugins
   betterzipql
@@ -68,11 +68,10 @@ casks_common=(
 casks_work=(
   datagrip
   diffmerge
-  docker
   gimp
   hex-fiend
   launchrocket
-  postman
+  yaak
   pycharm
   rider
   virtualbox

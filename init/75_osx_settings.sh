@@ -66,3 +66,5 @@ defaults write com.apple.print.PrintingPrefs "Quit When Finished" -bool true
 
 defaults -currentHost write -globalDomain NSStatusItemSelectionPadding -int 6
 defaults -currentHost write -globalDomain NSStatusItemSpacing -int 6
+
+defaults write com.apple.finder _FXEnableColumnAutoSizing -bool YES && killall Finder

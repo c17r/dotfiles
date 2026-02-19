@@ -137,3 +137,30 @@ function osx-alias() {
 	end tell
 EOF
 }
+
+
+function electron-check() {
+	for f in /Applications/*/Contents/Frameworks/Electron\ Framework.framework/Versions/A/Electron\ Framework; do
+		app=${f#/Applications/};
+		app=${app%%/Contents/*};
+		ev=$(rg -a -m1 -o -r '$1' 'Chrome/.*Electron/([0-9]+(\.[0-9]+){1,3})' -- "$f");
+		[ -z "$ev" ] && ev=$(rg -a -m1 -o -r '$1' 'Electron/([0-9]+(\.[0-9]+){1,3})' -- "$f");
+		if rg -a -q -F "_cornerMask" -- "$f"; then
+			echo -e "\033[31m❌ $app \033[2m(Electron ${ev:-})\033[0m";
+		else
+			echo -e "\033[32m✅ $app \033[2m(Electron ${ev:-})\033[0m";
+		fi;
+	done
+}
+
+
+function personal-update() {
+	header "Local Update" \
+		&& brew-update \
+		&& header "Updating Sentinel" \
+		&& ubuntu-ssh-dist-upgrade sentinel \
+		&& header "Updating Crow" \
+		&& ubuntu-ssh-dist-upgrade crow \
+		&& header "Updating Paladin" \
+		&& openbsd-ssh-update paladin
+}

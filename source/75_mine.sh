@@ -1,6 +1,7 @@
 [ -d ~/bin ] || mkdir ~/bin
 export PATH=~/bin:$(path_remove ~/bin)
 
+
 function hr() {
 	marker="="
 	[[ -n $1 ]] && marker=$1
@@ -22,13 +23,28 @@ function hr() {
 }
 
 
+function header() {
+	word=$1
+	word_size=${#word};
+
+	line=''
+	for (( i=1; i<=word_size; i++ )); do
+		line+="="
+	done
+
+	echo ""
+	echo $word
+	echo $line
+}
+
+
 function calc() {
 	echo "scale=2;$*" | bc
 }
 
 
 function pyn() {
-	pid=$(ps auxwww | awk '/jupyter/ && !/awk/ { print $2 }')
+	pid=$(ps auxwww | awk '/[j]upyter/ { print $2 }')
 
 	case "$1" in
 		stop)
@@ -59,4 +75,8 @@ function pyn() {
 			fi
 			;;
 	esac
+}
+
+function no-comments() {
+	egrep "^[^#]" $*
 }

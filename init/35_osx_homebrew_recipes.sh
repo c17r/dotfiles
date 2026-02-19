@@ -22,13 +22,13 @@ recipes_common=(
   java
   mas
   nave
-  poetry
   pyenv
   pyenv-virtualenvwrapper
   rbenv
   ripgrep
   ruby-build
   tree
+  uv
   wakeonlan
   wget
   z

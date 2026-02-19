@@ -25,14 +25,9 @@ function nave_install() {
 
 # Global npm modules to install.
 npm_globals=(
-  @angular/cli
-  grunt-cli
-  gulp-cli
   linken
-  yarn
-  yo
   npm-check-updates
-  pnpm
+  caprover
 )
 
 # Update npm and install global modules.

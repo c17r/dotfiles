@@ -23,7 +23,6 @@ pips=(
 	grequests
 	notebook
 	streamlink
-	pipenv
 	beautifulsoup4
 	lxml
 	gspread
@@ -41,5 +40,3 @@ done
 if [[ ! -f ~/.pypirc ]]; then
 	ln -nsf ~/odrive/Box/Sync/secrets/.pypirc
 fi
-
-curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python -
