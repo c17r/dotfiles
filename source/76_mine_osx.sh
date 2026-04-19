@@ -164,3 +164,7 @@ function personal-update() {
 		&& header "Updating Paladin" \
 		&& openbsd-ssh-update paladin
 }
+
+function stay-awake() {
+	caffeinate -dimsu
+}

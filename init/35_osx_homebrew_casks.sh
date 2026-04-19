@@ -53,12 +53,10 @@ casks_common=(
   qlprettypatch
   qlstephen
   quicklook-csv
-  quicklook-json
   quicknfo
   webpquicklook
 
   # Color pickers
-  colorpicker-developer
   colorpicker-skalacolor
 
   dotnet-sdk
@@ -70,7 +68,6 @@ casks_work=(
   diffmerge
   gimp
   hex-fiend
-  launchrocket
   yaak
   pycharm
   rider
@@ -83,7 +80,6 @@ casks_work=(
 casks_play=(
   audacity
   handbrake
-  messenger
   minecraft
   steam
 )
