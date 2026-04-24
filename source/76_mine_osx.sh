@@ -165,6 +165,19 @@ function personal-update() {
 		&& openbsd-ssh-update paladin
 }
 
+
 function stay-awake() {
 	caffeinate -dimsu
+}
+
+function say-loop() {
+	counter=1
+
+	while true
+	do
+		echo $counter
+		say $counter
+		((counter++))
+		sleep 2
+	done
 }
