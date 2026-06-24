@@ -23,6 +23,3 @@ function dotfiles() {
 }
 
 src
-
-# Added by get-aspire-cli.sh
-export PATH="$HOME/.aspire/bin:$PATH"

@@ -21,3 +21,9 @@ function uuid() {
 		echo $val
 	done
 }
+
+export ASPIRE_BIN="$HOME/.aspire/bin"
+export PATH="$ASPIRE_BIN:$(path_remove $ASPIRE_BIN)"
+
+export OPENCODE_BIN="$HOME/.opencode/bin"
+export PATH="$OPENCODE_BIN:$(path_remove $OPENCODE_BIN)"
