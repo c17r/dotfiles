@@ -161,6 +161,8 @@ function personal-update() {
 		&& ubuntu-ssh-dist-upgrade sentinel \
 		&& header "Updating Crow" \
 		&& ubuntu-ssh-dist-upgrade crow \
+		&& header "Updating Gaming Linux" \
+		&& ubuntu-ssh-dist-upgrade gaming-linux \
 		&& header "Updating Paladin" \
 		&& openbsd-ssh-update paladin
 }
