@@ -1,5 +1,5 @@
 # Initialize rbenv.
-source $DOTFILES/source/60_ruby.sh
+source $DOTFILES/source/65_ruby.sh
 
 rb2=$(rbenv install --list-all | grep -ve "[a-zA-Z]" | grep -E "^2\.\d+\." | tail -1)
 rb3=$(rbenv install --list-all | grep -ve "[a-zA-Z]" | grep -E "^3\.\d+\." | tail -1)

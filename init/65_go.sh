@@ -1,4 +1,4 @@
-source $DOTFILES/source/60_go.sh
+source $DOTFILES/source/65_go.sh
 
 go1=$(goenv install --list | grep -ve "[a-zA-Z]" | grep -E "^\s*1\.\d+\." | tail -1)
 

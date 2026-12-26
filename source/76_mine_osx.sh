@@ -155,14 +155,14 @@ function electron-check() {
 
 
 function personal-update() {
+#		&& header "Updating Gaming Linux" \
+#		&& ubuntu-ssh-dist-upgrade gaming-linux \
 	header "Local Update" \
 		&& brew-update \
 		&& header "Updating Sentinel" \
 		&& ubuntu-ssh-dist-upgrade sentinel \
 		&& header "Updating Crow" \
 		&& ubuntu-ssh-dist-upgrade crow \
-		&& header "Updating Gaming Linux" \
-		&& ubuntu-ssh-dist-upgrade gaming-linux \
 		&& header "Updating Paladin" \
 		&& openbsd-ssh-update paladin
 }

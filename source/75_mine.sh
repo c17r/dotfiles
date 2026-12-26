@@ -1,5 +1,7 @@
 [ -d ~/bin ] || mkdir ~/bin
-export PATH=~/bin:$(path_remove ~/bin)
+export PATH="~/bin:$(path_remove ~/bin)"
+
+export PATH="~/.local/bin:$(path_remove ~/.local/bin)"
 
 
 function hr() {
@@ -68,11 +70,10 @@ function pyn() {
 			then
 				mkdir -p ~/odrive/Box/Sync/ipython-notebook/
 				pushd ~/odrive/Box/Sync/ipython-notebook/
-				jupyter $style &
+				nohup jupyter notebook --no-browser < /dev/null > /dev/null 2>&1 &
 				popd
-			else
-				open http://localhost:8888
 			fi
+			open http://localhost:8888
 			;;
 	esac
 }

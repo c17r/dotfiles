@@ -9,6 +9,7 @@ kegs=(
   sdkman/tap
   oven-sh/bun
   twitchdev/twitch
+  anomalyco/tap
 )
 brew_tap_kegs
 

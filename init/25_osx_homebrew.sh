@@ -27,6 +27,7 @@ function brew_tap_kegs() {
     e_header "Tapping Homebrew kegs: ${kegs[*]}"
     for keg in "${kegs[@]}"; do
       $BREW_BIN tap $keg
+      $BREW_BIN trust $keg
     done
   fi
 }
