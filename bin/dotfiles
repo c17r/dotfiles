@@ -80,7 +80,7 @@ function get_os() {
 function path_remove() {
   local arg path
   path=":$PATH:"
-  for arg in "$@"; do path="${path//:$arg:/:}"; done
+  for arg in "$@"; do path="${path//:"$arg":/:}"; done
   path="${path%:}"
   path="${path#:}"
   echo "$path"
