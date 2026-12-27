@@ -1,7 +1,7 @@
 [ -d ~/bin ] || mkdir ~/bin
-export PATH="~/bin:$(path_remove ~/bin)"
+export PATH="$HOME/bin:$(path_remove $HOME/bin)"
 
-export PATH="~/.local/bin:$(path_remove ~/.local/bin)"
+export PATH="$HOME/.local/bin:$(path_remove $HOME/.local/bin)"
 
 
 function hr() {
