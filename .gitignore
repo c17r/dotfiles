@@ -1,3 +1,5 @@
+.DS_Store
+
 # Lots of junk goes in here.
 /caches/
 /backups/
@@ -8,6 +10,7 @@
 /link/.ssh/id_*
 !/link/.ssh/id_*.pub
 /link/.ssh/known_hosts
+/link/.ssh/known_hosts.old
 /link/.ssh/keys
 
 # Don't commit Vim plugins, vim-plug will install them.
